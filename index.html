@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Appointment Scheduler</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header class="header">
+<span class="menu">☰</span>
+<h2>Development Task</h2>
+</header>
+
+<div class="layout">
+<aside class="sidebar">
+<h3>CAPMINDS</h3>
+<ul>
+<li>Calendar</li>
+<li>Dashboard</li>
+</ul>
+</aside>
+
+<main class="main">
+<div class="top-actions">
+<button onclick="openModal()">+ Book Appointment</button>
+
+<input type="text" id="searchPatient" placeholder="Search Patient">
+<input type="text" id="searchDoctor" placeholder="Search Doctor">
+<input type="date" id="filterDate">
+</div>
+
+<div id="calendar" class="calendar"></div>
+
+<h3>Appointment Details</h3>
+<table>
+<thead>
+<tr>
+<th>Patient</th>
+<th>Doctor</th>
+<th>Hospital</th>
+<th>Specialty</th>
+<th>Date</th>
+<th>Time</th>
+<th>Action</th>
+</tr>
+</thead>
+<tbody id="appointmentList"></tbody>
+</table>
+</main>
+</div>
+
+<!-- MODAL -->
+<div id="modal" class="modal">
+<div class="modal-content">
+<h3>Schedule Appointment</h3>
+
+<input id="patient" placeholder="Patient Name">
+<input id="doctor" placeholder="Doctor Name">
+<input id="hospital" placeholder="Hospital Name">
+<input id="specialty" placeholder="Specialty">
+<input id="date" type="date">
+<input id="time" type="time">
+<textarea id="reason" placeholder="Reason"></textarea>
+
+<div class="modal-actions">
+<button onclick="closeModal()">Cancel</button>
+<button onclick="saveAppointment()">Save</button>
+</div>
+</div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
